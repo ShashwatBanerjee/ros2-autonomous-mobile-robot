@@ -2,26 +2,12 @@
 
 A differential-drive robot car built on an ESP32, bridged to **ROS 2 Humble** over **micro-ROS**. The ESP32 is a thin hardware interface — it drives the motors from `/cmd_vel` and publishes sensor data; all behavior logic (teleop, random-walk obstacle avoidance, stunt routine) lives in ROS 2 nodes on the host, so switching behaviors is just running a different node.
 
-Built as part of the **AIR 2026 (AI/ML with Robotics International Training Programme)** at IIIT Allahabad, under Prof. G.C. Nandi's AIR Lab.
+Built as part of the **AIR 2026 (AI/ML with Robotics International Training Programme)** at IIIT Allahabad.
 
 ![Platform](https://img.shields.io/badge/platform-ESP32-blue)
 ![ROS](https://img.shields.io/badge/ROS2-Humble-22314E?logo=ros&logoColor=white)
 ![micro--ROS](https://img.shields.io/badge/micro--ROS-UDP%3A8888-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
-
----
-
-## Demo
-
-| | |
-|---|---|
-| ![photo](photos/robot_front.jpg) | ![photo](photos/robot_top.jpg) |
-
-📹 Clips of teleop, random-walk, and stunt-spin runs are in [`videos/`](videos/).
-
-> Drop your images into `photos/` and clips into `videos/` — see the placeholder notes in each folder, or rename freely and update the table above.
-
----
 
 ## Why this project
 
@@ -140,7 +126,7 @@ Requires [PlatformIO](https://platformio.org/) and the `micro_ros_platformio` li
 
 ## Acknowledgements
 
-Built during the AIR 2026 programme at IIIT Allahabad's AIR Lab, under Prof. G.C. Nandi.
+Built during the AIR 2026 programme at IIIT Allahabad's AIR Lab.
 
 ## License
 
