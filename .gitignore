@@ -1,0 +1,25 @@
+# PlatformIO
+firmware/.pio/
+.pio/
+
+# ROS2 / colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+*.swp
+
+# Large media (track via Git LFS or link out instead of committing raw video)
+videos/*.mp4
+videos/*.mov
+!videos/.gitkeep
